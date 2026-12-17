@@ -11,7 +11,7 @@
 - 💼 Currently working at **ICC**, managing corporate domain administration and executive tracking systems.
 - 🛠️ Former **Software Development Trainee** in Group IT at **The Capital Maharaja Group** (worked on the *MIM Student Portal* & *Kevilton Smart Home App*).
 - 🌱 Currently focused on **Full-Stack Web Development**, **Machine Learning Workflows**, and **Web Security**.
-- 📫 Reach me at: **your-email@example.com**
+- 📫 Reach me at: **prageeth.kweerasekara@gmail.com**
 
 ---
 
@@ -66,7 +66,7 @@
   <a href="https://your-portfolio-link.com" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" />
   </a>
-  <a href="mailto:your-email@example.com">
+  <a href="mailto:prageeth.kweerasekara@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
