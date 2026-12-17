@@ -29,7 +29,6 @@
 <td width="60%" valign="top">
 
 - 🎓 **4th-Year BSc (Hons) in Information Technology** at **SLIIT** (Malabe, Sri Lanka)
-- 💼 Currently at **ICC**, managing corporate domain administration and executive tracking systems
 - 🛠️ Former **Software Development Trainee** in Group IT at **The Capital Maharaja Group** (*MIM Student Portal* & *Kevilton Smart Home App*)
 - 🌱 Focused on **Full-Stack Web Development**, **Machine Learning Workflows** and **Web Security**
 - 📫 Reach me at: **prageeth.kweerasekara@gmail.com**
