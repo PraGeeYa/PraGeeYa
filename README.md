@@ -1,9 +1,9 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,20&height=230&section=header&text=Prageeth%20Weerasekara&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20ML%20%26%20Cloud%20Enthusiast&descSize=18&descAlignY=58" alt="header" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,20&height=230&section=header&text=Prageeth%20Weerasekara&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer&descAlignY=58" alt="header" />
 
 <a href="https://github.com/PraGeeYa">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=2563EB&center=true&vCenter=true&width=720&height=50&lines=Hi+there%2C+I'm+Prageeth+%F0%9F%91%8B;Full-Stack+Developer;IT+Undergraduate+%40+SLIIT;ML+%26+Cloud+Enthusiast;Building+clean+digital+experiences+from+Sri+Lanka+%F0%9F%87%B1%F0%9F%87%B0" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2563EB&center=true&vCenter=true&width=720&height=50&lines=Full-Stack+Developer;IT+Undergraduate+at+SLIIT;ML+and+Cloud+Enthusiast;Building+clean+digital+experiences" alt="Typing animation" />
 </a>
 
 <p>
@@ -115,10 +115,6 @@ A clean, responsive developer portfolio designed with a crisp white-and-blue int
 <div align="center">
   <img height="180" src="https://github-readme-stats.vercel.app/api?username=PraGeeYa&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12" alt="GitHub Stats" />
   <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PraGeeYa&layout=compact&theme=tokyonight&hide_border=true&border_radius=12" alt="Top Languages" />
-</div>
-
-<div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=PraGeeYa&theme=react-dark&hide_border=true&bg_color=0d1117&color=2563EB&line=2563EB&point=ffffff" alt="Contribution graph" />
 </div>
 
 ---
